@@ -44,13 +44,13 @@ I'm a Computer Science student passionate about **Software Development, Data Str
 
 ## 🚀 Featured Projects
 
-### 💬 Chat Application
+### 👨‍💼 Employee Management System (EMS)
 
-A chat application built with modern web technologies, featuring a responsive interface and database integration.
+A React-based employee management application with separate Admin and Employee dashboards for task creation, assignment, task status tracking, employee management, and task statistics.
 
-**Tech:** React, JavaScript, Database
+**Tech:** React.js, JavaScript, React Context API, Local Storage, CSS, Vite
 
----
+
 
 ### 🅿️ Parking Lot Management System
 
